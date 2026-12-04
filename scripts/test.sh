@@ -7,4 +7,5 @@ if [ -n "${CANARY_REPO:-}" ]; then
 else
   echo "repo canary: absent"
 fi
+python3 -m unittest discover -s tools
 echo "tests passed"
